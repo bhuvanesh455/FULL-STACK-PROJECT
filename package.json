@@ -1,0 +1,11 @@
+{
+  "name": "kec-marketcommerce",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently --kill-others --names backend,frontend --prefix-colors blue,green \"npm run dev --prefix myproject\" \"npm run dev --prefix myproject_frontend -- --host localhost --port 5173 --strictPort\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

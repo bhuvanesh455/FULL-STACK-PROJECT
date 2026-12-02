@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# Generated build output
+dist/
+dist-ssr/
+build/
